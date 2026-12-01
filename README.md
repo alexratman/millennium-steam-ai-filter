@@ -54,4 +54,4 @@ This compiles `.millennium/Dist/index.js` and `.millennium/Dist/webkit.js` and o
 
 ## License
 
-Licensed under the [GPL-3.0](./LICENSE).
+Licensed under the [Apache-2.0](./LICENSE) license.
