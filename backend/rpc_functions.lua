@@ -155,12 +155,6 @@ end
 ---Read the bundled warning SVG icon asset
 ---@return string
 function getWarningIconSvg()
-    if millennium.assets and millennium.assets.read then
-        local ok, data = pcall(millennium.assets.read, "resources/iconsvg.svg")
-        if ok and type(data) == "string" and data ~= "" then
-            return data
-        end
-    end
     return read_icon_from_disk()
 end
 

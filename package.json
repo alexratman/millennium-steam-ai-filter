@@ -3,15 +3,13 @@
   "version": "3.5.1",
   "private": true,
   "scripts": {
-    "dev": "starlight watch",
-    "build": "node -e \"const fs = require('fs'); if (!fs.existsSync('dist')) fs.mkdirSync('dist');\" && starlight pack --release",
-    "build:unpacked": "node build-unpacked.mjs",
-    "prepare": "starlight lsp"
+    "build": "node build-unpacked.mjs"
+  },
+  "dependencies": {
+    "esbuild": "^0.28.2"
   },
   "devDependencies": {
-    "@steambrew/starlight": "^1.1.3",
     "@types/react": "19.1.1",
-    "@types/react-dom": "19.1.1",
-    "esbuild": "^0.28.2"
+    "@types/react-dom": "19.1.1"
   }
 }

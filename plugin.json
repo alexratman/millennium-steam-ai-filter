@@ -4,5 +4,8 @@
   "common_name": "AI Generated Content Filter for Steam",
   "description": "Label, highlight, or hide Steam games based on their AI-generated content disclosures.",
   "version": "3.5.1",
-  "backendType": "lua"
+  "backendType": "lua",
+  "include": [
+    "resources"
+  ]
 }
