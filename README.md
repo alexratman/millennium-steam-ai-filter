@@ -18,7 +18,7 @@ Native Steam Client addon for [Millennium](https://github.com/SteamClientHomebre
 > **Note:** Millennium's **Install a plugin** modal only accepts remote `steambrew.app` plugin IDs and has no local file picker. Install local or unsigned `.star` files by placing them directly in Millennium's plugins folder (`>= v3.4.0` loads top-level `*.star` files automatically without a signing key or Developer Mode flag).
 
 ### Option 1: Unpacked Plugin Directory (Recommended)
-1. Build the unpacked plugin directory:
+1. Download the unpacked release zip from [GitHub Releases](https://github.com/alexratman/millennium-steam-ai-filter/releases) and extract `steam-ai-disclosure-filter/`, **or** build `dist/steam-ai-disclosure-filter/` locally (`dist/` is not tracked in Git):
 
 ```bash
 npm install
@@ -30,11 +30,11 @@ npm run build:unpacked
    - **Windows (default):** `C:\Program Files (x86)\Steam\millennium\plugins\` (or `<SteamInstallPath>\millennium\plugins\`; do not use legacy `\plugins\` or `\ext\plugins\`).
    - **Linux:** `~/.local/share/millennium/plugins/` (or `$XDG_DATA_HOME/millennium/plugins/`).
    - **macOS:** `~/Library/Application Support/Millennium/plugins/`.
-3. Copy the entire `dist/steam-ai-disclosure-filter/` folder into that `plugins` folder (removing any older `steam-ai-disclosure-filter.star` file so plugin IDs do not conflict).
+3. Copy the entire `steam-ai-disclosure-filter/` folder (from the release download or `./dist/steam-ai-disclosure-filter/`) into that `plugins` folder, removing any older `steam-ai-disclosure-filter.star` file so plugin IDs do not conflict.
 4. Restart Steam, then toggle **AI Generated Content Filter for Steam** on under **Steam -> Settings -> Millennium -> Plugins**.
 
 ### Option 2: Local `.star` Bundle Install
-1. Copy `steam-ai-disclosure-filter.star` (from `dist/` or a release download) **directly** into the `plugins` folder above. Do not extract it or place it inside a subfolder.
+1. Download `steam-ai-disclosure-filter.star` from [GitHub Releases](https://github.com/alexratman/millennium-steam-ai-filter/releases) (or generate `./dist/steam-ai-disclosure-filter.star` locally with `npm install && npm run build`) and copy it **directly** into the `plugins` folder above. Do not extract it or place it inside a subfolder.
 2. Reopen **Steam -> Settings -> Millennium -> Plugins** (or restart Steam), toggle **AI Generated Content Filter for Steam** on, click **Save Changes**, and click **Reload Now**.
 
 ### Option 3: Build & Auto-Install `.star` from Source (Windows / Linux)
